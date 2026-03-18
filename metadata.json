@@ -1,0 +1,5 @@
+{
+  "name": "Flutter Layout Explorer",
+  "description": "A professional UI demonstration of Row, Column, and Container layout patterns with scroll-to-bottom functionality.",
+  "requestFramePermissions": []
+}
